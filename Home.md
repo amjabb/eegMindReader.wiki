@@ -1,3 +1,3 @@
 Welcome to the eegMindReader wiki!
 
-[Project Report](../EEGMindReaders.pdf "ALT TEXT")
+[Project Report](EEGMindReaders.pdf "ALT TEXT")
