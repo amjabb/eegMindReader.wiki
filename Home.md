@@ -1,3 +1,3 @@
 Welcome to the eegMindReader wiki!
 
-[Project Report](/files/EEGMindReaders.pdf)
+[Project Presentation](/files/EEGMindReaders "Project Presentation PDF")
